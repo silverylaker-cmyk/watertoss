@@ -1,5 +1,5 @@
 // 오프라인에서도 열리도록 앱 파일을 저장해 둠. 파일을 바꾸면 VERSION 을 올릴 것.
-const VERSION = 'water-ring-v1';
+const VERSION = 'water-ring-v2';
 const FILES = ['./', 'index.html', 'style.css', 'js/game.js', 'manifest.webmanifest',
   'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 

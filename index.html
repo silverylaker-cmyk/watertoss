@@ -17,8 +17,7 @@
 <body>
   <canvas id="game" aria-label="물 고리 걸기 게임 화면"></canvas>
 
-  <button class="jet-btn" id="jetLeft" aria-label="왼쪽 물 쏘기"></button>
-  <button class="jet-btn" id="jetRight" aria-label="오른쪽 물 쏘기"></button>
+  <button class="jet-btn" id="jetBtn" aria-label="물 쏘기"></button>
 
   <div class="top-bar">
     <button class="icon-btn" id="btnRestart" aria-label="다시 시작">↻</button>
@@ -29,11 +28,11 @@
   <div class="overlay" id="titleScreen">
     <div class="card">
       <h1>물 고리 걸기</h1>
-      <p>휴대폰을 <b>옆으로 돌려</b> 잡고, 좌우 아래 버튼을 눌러 물을 쏘세요.<br>
+      <p>휴대폰을 <b>세로로</b> 잡고, 오른쪽 아래 버튼을 눌러 물을 쏘세요.<br>
          기울이면 물속 고리가 따라 움직여요. 고리를 기둥에 모두 걸면 성공!</p>
       <button class="big-btn" id="btnStart">시작하기</button>
       <p class="hint" id="bestLine"></p>
-      <p class="hint small">PC: ← → (또는 A / D) 물 쏘기 · Q / E 기울이기</p>
+      <p class="hint small">PC: 스페이스(또는 →) 물 쏘기 · Q / E 기울이기</p>
     </div>
   </div>
 
@@ -47,7 +46,7 @@
 
   <div class="rotate-msg" id="rotateMsg">
     <div class="phone-icon"></div>
-    <p>휴대폰을 옆으로 돌려주세요</p>
+    <p>휴대폰을 세로로 세워주세요</p>
   </div>
 
   <script src="js/game.js"></script>

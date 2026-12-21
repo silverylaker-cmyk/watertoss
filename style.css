@@ -53,8 +53,9 @@ canvas#game { position: fixed; inset: 0; width: 100vw; height: 100vh; height: 10
   animation: turn 1.8s ease-in-out infinite;
 }
 .phone-icon::after { content: ""; position: absolute; bottom: 6px; left: 50%; width: 14px; height: 4px; margin-left: -7px; background: #fff; border-radius: 2px; }
-@keyframes turn { 0%, 25% { transform: rotate(0); } 60%, 100% { transform: rotate(-90deg); } }
+@keyframes turn { 0%, 25% { transform: rotate(-90deg); } 60%, 100% { transform: rotate(0); } }
 
-@media (orientation: portrait) {
+/* 휴대폰을 가로로 눕혔을 때만 안내 (PC 는 가운데 세로 판으로 그대로 보임) */
+@media (orientation: landscape) and (pointer: coarse) {
   body.started .rotate-msg { display: flex; }
 }
