@@ -76,12 +76,13 @@
     tank.l = FRAME; tank.r = W - FRAME; tank.t = TOP_PAD; tank.b = H - BASE_H;
     const tw = tank.r - tank.l, th = tank.b - tank.t;
     // 기둥 5개: 아래 줄 3개, 위 줄 2개 (높이는 물통 높이 비율)
+    // 오른쪽 아래 물구멍의 물줄기에 걸린 고리가 빠지지 않도록 위쪽·왼쪽에 둠
     const spec = [
-      { fx: 0.20, fy: 0.20 },
-      { fx: 0.50, fy: 0.27 },
-      { fx: 0.80, fy: 0.20 },
-      { fx: 0.35, fy: 0.50 },
-      { fx: 0.65, fy: 0.50 },
+      { fx: 0.13, fy: 0.40 },
+      { fx: 0.37, fy: 0.46 },
+      { fx: 0.61, fy: 0.40 },
+      { fx: 0.25, fy: 0.66 },
+      { fx: 0.49, fy: 0.66 },
     ];
     pegs = spec.map((s) => {
       const x = tank.l + tw * s.fx;
