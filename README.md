@@ -23,8 +23,9 @@
 
 ## 실행
 - 센서·전체화면은 **HTTPS**에서만 동작하므로 GitHub Pages 로 배포:
-  저장소 Settings → Pages → Build and deployment → Source: *Deploy from a branch*,
-  Branch: `main` / `(root)` → Save.
+  저장소 Settings → Pages → Build and deployment → Source: *GitHub Actions*.
+  그러면 `main` 에 합쳐질 때마다 `.github/workflows/pages.yml` 이 자동으로 배포함.
+  (Actions 탭의 "Pages 배포" → *Run workflow* 로 손으로 다시 돌릴 수도 있음)
 - 로컬 확인: `npx serve .` 후 브라우저로 열기 (센서는 PC에선 Q/E 키로 대신).
 - iPhone(Safari)은 시작 버튼을 누를 때 "동작 및 방향 접근" 허용 창이 뜸.
 
