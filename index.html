@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#0e7c86">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="물 고리">
+  <title>물 고리 걸기</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="game" aria-label="물 고리 걸기 게임 화면"></canvas>
+
+  <button class="jet-btn" id="jetLeft" aria-label="왼쪽 물 쏘기"></button>
+  <button class="jet-btn" id="jetRight" aria-label="오른쪽 물 쏘기"></button>
+
+  <div class="top-bar">
+    <button class="icon-btn" id="btnRestart" aria-label="다시 시작">↻</button>
+    <button class="icon-btn" id="btnSound" aria-label="소리 켜기/끄기">🔊</button>
+    <button class="icon-btn" id="btnFull" aria-label="전체화면">⛶</button>
+  </div>
+
+  <div class="overlay" id="titleScreen">
+    <div class="card">
+      <h1>물 고리 걸기</h1>
+      <p>휴대폰을 <b>옆으로 돌려</b> 잡고, 좌우 아래 버튼을 눌러 물을 쏘세요.<br>
+         기울이면 물속 고리가 따라 움직여요. 고리를 기둥에 모두 걸면 성공!</p>
+      <button class="big-btn" id="btnStart">시작하기</button>
+      <p class="hint" id="bestLine"></p>
+      <p class="hint small">PC: ← → (또는 A / D) 물 쏘기 · Q / E 기울이기</p>
+    </div>
+  </div>
+
+  <div class="overlay hidden" id="winScreen">
+    <div class="card">
+      <h1>완성!</h1>
+      <p id="winText"></p>
+      <button class="big-btn" id="btnAgain">다시 하기</button>
+    </div>
+  </div>
+
+  <div class="rotate-msg" id="rotateMsg">
+    <div class="phone-icon"></div>
+    <p>휴대폰을 옆으로 돌려주세요</p>
+  </div>
+
+  <script src="js/game.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+    }
+  </script>
+</body>
+</html>
